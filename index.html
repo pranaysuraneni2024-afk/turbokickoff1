@@ -1,29 +1,76 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#0b1426"><meta name="description" content="Turbo Kickoff — rocket-powered car soccer. Play in your browser.">
-<title>Turbo Kickoff — Rocket-powered Car Soccer</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080d19">
+<meta name="description" content="Turbo Kickoff — rocket-powered car soccer. Boost, flip and score in your browser.">
+<title>Turbo Kickoff — Garage Edition</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<header class="nav"><a class="brand" href="#home"><span class="burst">✳</span> Turbo Kickoff</a><nav id="navLinks"><a href="#features">Features</a><a href="#garage">Garage</a><a href="#how">How to play</a><a href="#faq">FAQ</a></nav><a class="nav-play" href="#play">Play</a><button class="menu" id="menuToggle" aria-label="Toggle menu">☰</button></header>
+<div class="topline"><span class="status-dot"></span> GARAGE EDITION IS LIVE <span class="topline-divider">/</span> <a href="#updates">SEE WHAT'S NEW <span aria-hidden="true">↗</span></a></div>
+<header class="nav">
+  <a class="brand" href="#home" aria-label="Turbo Kickoff home"><span class="brand-mark" aria-hidden="true"><span class="brand-ball"></span></span><span class="brand-name">TURBO <b>KICKOFF</b></span></a>
+  <button class="menu" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Open navigation">☰</button>
+  <nav id="navLinks"><a href="#experience">THE GAME</a><a href="#garage">GARAGE</a><a href="#updates">UPDATES</a><a href="#faq">FAQ</a><a href="#contact">SUPPORT</a></nav>
+  <a class="nav-play" href="#play">PLAY NOW <span>↗</span></a>
+</header>
 <main id="home">
 <section class="hero">
-<div class="pill"><span>⚡</span> Plays right in your browser · no download</div>
-<h1>Rocket-powered<br><span>car soccer</span></h1>
-<p class="intro">Boost, flip and drive up the walls in fast 3D matches against bots. Build your dream car and take it to eight different stadiums.</p>
-<div class="actions"><a class="button primary" href="#play">▶ &nbsp;Play now</a><a class="button secondary" href="#features">See what's inside</a></div>
-<div class="showcase" aria-label="Blue and orange cars facing off around the ball"><div class="ground"></div><div class="glow blueglow"></div><div class="glow orangeglow"></div><div class="ball"><span></span></div>
-<div class="car bluecar"><div class="roof"></div><div class="body"></div><i class="wheel w1"></i><i class="wheel w2"></i></div>
-<div class="car orangecar"><div class="roof"></div><div class="body"></div><i class="wheel w1"></i><i class="wheel w2"></i></div>
-<div class="sparks">✦</div></div>
-<div class="stats" id="features"><div class="stat"><strong>17</strong><span>car bodies</span></div><div class="stat"><strong>20</strong><span>decals</span></div><div class="stat"><strong>8</strong><span>stadiums</span></div><div class="stat"><strong>8</strong><span>boost effects</span></div><div class="stat"><strong>12</strong><span>wheel sets</span></div></div>
+  <div class="hero-grid"></div><div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+  <div class="hero-copy">
+    <div class="eyebrow"><span class="eyebrow-line"></span> THE GARAGE EDITION <span class="eyebrow-line"></span></div>
+    <h1>DRIVE FAST.<br><span>SCORE BIG.</span></h1>
+    <p class="hero-lede">Rocket-powered car soccer. Hit the boost, take flight, and send it top corner. Your next kickoff is one click away.</p>
+    <div class="hero-actions"><a class="button button-primary" href="#play"><span class="play-icon">▶</span> PLAY TURBO KICKOFF</a><a class="text-link" href="#experience">DISCOVER THE GAME <span>↓</span></a></div>
+    <div class="hero-proof"><span><i></i> PLAY IN YOUR BROWSER</span><span><i></i> NO DOWNLOAD REQUIRED</span></div>
+  </div>
+  <div class="arena-art" aria-label="Illustration of two rocket cars facing off around a soccer ball">
+    <div class="arena-sun"></div><div class="arena-ring"></div><div class="arena-floor"></div><div class="arena-line"></div>
+    <div class="ball"><span></span></div>
+    <div class="hero-car car-blue"><div class="car-flame"></div><div class="car-top"></div><div class="car-shell"></div><i></i><b></b></div>
+    <div class="hero-car car-orange"><div class="car-flame"></div><div class="car-top"></div><div class="car-shell"></div><i></i><b></b></div>
+    <div class="art-label label-left">PLAYER 01 <b>BLUE TEAM</b></div><div class="art-label label-right">CHALLENGE ACCEPTED <b>ORANGE TEAM</b></div>
+    <div class="art-cross cross-one">✳</div><div class="art-cross cross-two">✦</div>
+  </div>
+  <div class="hero-bottom"><span>BUILT FOR THE BIG MOMENTS</span><span class="scroll-cue">SCROLL TO EXPLORE <b>↓</b></span><span>01 / TURBO KICKOFF</span></div>
 </section>
-<section class="section" id="how"><div class="section-head"><div><small>THE GAME</small><h2>Built for big plays.</h2></div><p>Easy to jump into. Hard to stop playing.</p></div><div class="feature-grid"><article><div class="icon">⚡</div><h3>Hit the boost</h3><p>Burn boost to close the gap, race back on defense, or launch into a play.</p></article><article><div class="icon">↗</div><h3>Take flight</h3><p>Jump, flip and challenge the ball in the air. Get creative with your shots.</p></article><article><div class="icon">◎</div><h3>Play your way</h3><p>Practice, customize your ride, and take on bot opponents in 3D matches.</p></article></div></section>
-<section class="section garage" id="garage"><div class="section-head"><div><small>MAKE IT YOURS</small><h2>Your garage. Your style.</h2></div><p>Mix bodies, decals, boosts and wheels to create your signature ride.</p></div><div class="garage-preview"><div class="garage-glow"></div><div class="garagecar"><div class="g-roof"></div><div class="g-body"><span class="stripe"></span></div><i class="g-wheel one"></i><i class="g-wheel two"></i></div><div class="garage-tag">GARAGE EDITION <b>◆</b></div></div></section>
-<section class="section updates" id="faq"><div class="section-head"><div><small>WHAT'S NEW</small><h2>Launch is just the start.</h2></div><p>Small fixes along the way. Bigger drops ahead.</p></div><div class="update-list"><div><span class="date">NOV 29</span><div><b>Garage Edition Launch</b><p>Turbo Kickoff is live.</p></div><label class="live">LIVE</label></div><div><span class="date">NOV 30 — DEC 02</span><div><b>Launch hotfixes</b><p>Bug fixes, stability, controls and polish.</p></div><label>PATCH</label></div><div><span class="date">DEC 03 — DEC 05</span><div><b>Minor improvements</b><p>Handling, physics consistency, interface and performance.</p></div><label>PATCH</label></div><div><span class="date">DEC 13</span><div><b>Arena Expansion</b><p>New arenas, cars, Golden Goal mode, boost pads, cosmetics and more.</p></div><label class="major">MAJOR</label></div></div></section>
-<section class="play-section" id="play"><small>READY TO KICK OFF?</small><h2>Jump into the game.</h2><p>Play Turbo Kickoff right in your browser.</p><a class="button primary" href="https://claude.ai/artifact/KAFwRzrwSWmhaHSyBz5532" target="_blank" rel="noopener">Launch game ↗</a><div class="embed"><iframe src="https://claude.ai/artifact/KAFwRzrwSWmhaHSyBz5532" title="Turbo Kickoff game" loading="lazy" allow="fullscreen"></iframe></div><p class="embed-note">If the game doesn't load in the frame, use Launch game above.</p></section>
-</main><footer class="site-footer"><a class="brand" href="#home"><span class="burst">✳</span> Turbo Kickoff</a><span>Rocket-powered car soccer</span><div class="studio-credit"><span class="arabcat-logo" aria-label="ArabCat Studios black cat logo"><svg viewBox="0 0 64 64" role="img" aria-hidden="true"><path fill="#111" d="M10 8 24 17Q32 12 40 17L54 8 52 25Q58 33 55 43 50 56 32 57 14 56 9 43 6 33 12 25Z"/><path fill="#f5c52d" d="M18 31q4-6 10-2t4 8q0 8-8 8t-8-8q0-3 2-6Zm28 0q-4-6-10-2t-4 8q0 8 8 8t8-8q0-3-2-6Z"/><path fill="#111" d="M26 38h12l-6 7zM20 27q4-2 7 1l-3 3-4-4Zm24 0q-4-2-7 1l3 3 4-4Z"/></svg></span><span class="credit-text"><b>Programmed &amp; developed by</b><strong>ArabCat Studios</strong></span></div><a href="#home">Back to top ↑</a></footer><script src="script.js"></script></body></html>
+<section class="quick-stats" aria-label="Game content">
+  <div><strong>17</strong><span>CAR BODIES</span></div><div><strong>20</strong><span>DECALS</span></div><div><strong>8</strong><span>STADIUMS</span></div><div><strong>8</strong><span>BOOST EFFECTS</span></div><div><strong>12</strong><span>WHEEL SETS</span></div>
+</section>
+<section class="section experience" id="experience">
+  <div class="section-kicker">01 / THE EXPERIENCE</div><div class="section-heading"><h2>MORE THAN<br><em>JUST A GAME.</em></h2><p>Every match is a chance to pull off something ridiculous. Master the movement, read the bounce, and make your moment.</p></div>
+  <div class="feature-grid">
+    <article class="feature-card feature-blue"><div class="feature-number">01</div><div class="feature-symbol">⚡</div><h3>BOOST INTO ACTION</h3><p>Build speed, chase down the play and rocket back into position when your team needs you.</p><span class="feature-rule"></span></article>
+    <article class="feature-card feature-purple"><div class="feature-number">02</div><div class="feature-symbol">↗</div><h3>OWN THE AIR</h3><p>Jump, flip and challenge the ball above the field. Timing turns a regular hit into a highlight.</p><span class="feature-rule"></span></article>
+    <article class="feature-card feature-orange"><div class="feature-number">03</div><div class="feature-symbol">◈</div><h3>MAKE IT YOURS</h3><p>Build your look with car bodies, paint, decals, wheels, boosts and more Garage Edition style.</p><span class="feature-rule"></span></article>
+  </div>
+</section>
+<section class="garage-section" id="garage"><div class="garage-inner"><div class="section-kicker">02 / THE GARAGE</div><div class="garage-copy"><h2>YOUR RIDE.<br><em>YOUR RULES.</em></h2><p>Find a style that feels like yours. From clean competition builds to loud custom looks, the garage is where your car gets its identity.</p><a class="button button-outline" href="#play">TAKE IT TO THE FIELD <span>↗</span></a></div><div class="garage-stage"><div class="garage-light"></div><div class="garage-platform"></div><div class="garage-showcar"><div class="showcar-roof"></div><div class="showcar-window"></div><div class="showcar-body"><span></span></div><i class="show-wheel wheel-a"></i><i class="show-wheel wheel-b"></i></div><div class="garage-stamp">CUSTOM<br><b>BUILT</b><br>TO PLAY</div><div class="garage-caption">GARAGE EDITION <span>◆</span></div></div></div></section>
+<section class="updates section" id="updates"><div class="section-kicker">03 / THE ROAD AHEAD</div><div class="section-heading"><h2>ALWAYS<br><em>IN MOTION.</em></h2><p>Launch is the starting line. Expect smaller refinements between bigger content drops.</p></div>
+  <div class="update-list">
+    <article class="update-row"><div class="update-date">NOV 29 <span>2026</span></div><div class="update-main"><h3>GARAGE EDITION LAUNCH</h3><p>Turbo Kickoff goes live.</p></div><span class="update-tag tag-live">LIVE</span></article>
+    <article class="update-row"><div class="update-date">NOV 30 — DEC 02 <span>2026</span></div><div class="update-main"><h3>LAUNCH HOTFIXES</h3><p>Bug fixes, stability, control tuning and polish.</p></div><span class="update-tag">PATCH</span></article>
+    <article class="update-row"><div class="update-date">DEC 03 — DEC 05 <span>2026</span></div><div class="update-main"><h3>MINOR IMPROVEMENTS</h3><p>Handling, physics consistency, interface and performance.</p></div><span class="update-tag">PATCH</span></article>
+    <article class="update-row"><div class="update-date">DEC 13 <span>2026</span></div><div class="update-main"><h3>ARENA EXPANSION</h3><p>New arenas, cars, Golden Goal, boost pads, cosmetics and more.</p></div><span class="update-tag tag-major">MAJOR</span></article>
+  </div>
+</section>
+<section class="play-section" id="play"><div class="play-backdrop"></div><div class="play-content"><div class="section-kicker">04 / YOUR NEXT MATCH</div><h2>THE FIELD<br><em>IS YOURS.</em></h2><p>Fire up Turbo Kickoff and get straight into the action.</p><a class="button button-primary button-large" href="https://claude.ai/artifact/KAFwRzrwSWmhaHSyBz5532" target="_blank" rel="noopener noreferrer">LAUNCH THE GAME <span>↗</span></a><div class="play-note">OPENS THE GAME IN A NEW TAB</div></div></section>
+<section class="faq-section section" id="faq"><div class="section-kicker">05 / QUICK ANSWERS</div><div class="section-heading"><h2>GOOD TO<br><em>KNOW.</em></h2><p>A few quick details before you hit the field.</p></div><div class="faq-list">
+  <details><summary>Do I need to download anything?<span>+</span></summary><p>No download is required to visit the website. Use the Play button to open the game in your browser.</p></details>
+  <details><summary>Can I play on mobile?<span>+</span></summary><p>The website is designed to work on mobile, tablet and desktop. Game control support depends on the game build.</p></details>
+  <details><summary>How can I report a bug or share an idea?<span>+</span></summary><p>Use the contact form below. Include what happened and, if possible, the device and browser you were using.</p></details>
+</div></section>
+<section class="contact-section" id="contact"><div class="contact-inner"><div class="contact-copy"><div class="section-kicker">06 / CONTACT & SUPPORT</div><h2>GOT A<br><em>CONCERN?</em></h2><p>Found a bug? Have feedback or an idea for Turbo Kickoff? Send a message. Player feedback helps make the game better.</p><div class="contact-email"><span>PLAYER FEEDBACK</span><strong>YOUR IDEAS HELP SHAPE THE GAME</strong></div></div>
+<form class="contact-form" id="contactForm"><div class="form-heading">SEND A MESSAGE <span>WE'D LOVE TO HEAR FROM YOU</span></div><label for="contactName">YOUR NAME</label><input id="contactName" name="name" type="text" placeholder="Your name" required maxlength="80"><label for="contactEmail">YOUR EMAIL</label><input id="contactEmail" name="email" type="email" placeholder="you@example.com" required maxlength="120"><label for="contactSubject">SUBJECT</label><select id="contactSubject" name="subject"><option>General question</option><option>Bug report</option><option>Suggestion / feedback</option><option>Other concern</option></select><label for="contactMessage">MESSAGE</label><textarea id="contactMessage" name="message" rows="5" placeholder="Tell us what's on your mind..." required maxlength="4000"></textarea><button class="button button-primary send-button" type="submit">SEND MESSAGE <span>↗</span></button><p class="form-note">Online message sending is coming soon. This form is not connected yet.</p><p class="form-status" id="formStatus" role="status" aria-live="polite"></p></form>
+</div></section>
+</main>
+<footer class="site-footer"><a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true"><span class="brand-ball"></span></span><span class="brand-name">TURBO <b>KICKOFF</b></span></a><span class="footer-tagline">ROCKET-POWERED CAR SOCCER</span><div class="studio-credit"><span class="arabcat-logo" aria-label="ArabCat Studios logo"><svg viewBox="0 0 64 64" aria-hidden="true"><path fill="#111" d="M10 8 24 17Q32 12 40 17L54 8 52 25Q58 33 55 43 50 56 32 57 14 56 9 43 6 33 12 25Z"/><path fill="#f5c52d" d="M18 31q4-6 10-2t4 8q0 8-8 8t-8-8q0-3 2-6Zm28 0q-4-6-10-2t-4 8q0 8 8 8t8-8q0-3-2-6Z"/><path fill="#111" d="M26 38h12l-6 7z"/></svg></span><span class="credit-text"><b>PROGRAMMED &amp; DEVELOPED BY</b><strong>ARABCAT STUDIOS</strong></span></div><a class="back-top" href="#home">BACK TO TOP ↑</a></footer>
+<div class="copyright">© 2026 TURBO KICKOFF. ALL RIGHTS RESERVED.</div>
+<script src="script.js"></script>
+</body>
+</html>
