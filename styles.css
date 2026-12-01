@@ -107,3 +107,11 @@ a { transition:color .25s ease, opacity .25s ease, transform .25s ease; }
 @media (prefers-reduced-motion: reduce) {
   *,*::before,*::after { scroll-behavior:auto !important; animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important; }
 }
+
+
+/* Soft entrance transitions for page sections */
+.reveal-on-scroll { opacity:0; transform:translateY(22px); transition:opacity .65s ease,transform .65s cubic-bezier(.2,.7,.2,1); }
+.reveal-on-scroll.is-visible { opacity:1; transform:translateY(0); }
+@media (prefers-reduced-motion:reduce) {
+  .reveal-on-scroll,.reveal-on-scroll.is-visible { opacity:1; transform:none; transition:none; }
+}
