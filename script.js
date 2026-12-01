@@ -18,14 +18,23 @@ if(contactForm){
   contactForm.addEventListener('submit',event=>{
     event.preventDefault();
     if(!contactForm.reportValidity()) return;
-    const data=new FormData(contactForm);
-    const name=String(data.get('name')||'').trim();
-    const email=String(data.get('email')||'').trim();
-    const subject=String(data.get('subject')||'General question');
-    const message=String(data.get('message')||'').trim();
-    const body=['Name: '+name,'Reply email: '+email,'','Message:',message].join('\n');
-    const mailto='mailto:pranaysuraneni2024@gmail.com?subject='+encodeURIComponent('[Turbo Kickoff] '+subject)+'&body='+encodeURIComponent(body);
-    if(formStatus) formStatus.textContent='Opening your email app… Please press Send there to deliver your message.';
-    window.location.href=mailto;
+    if(formStatus) formStatus.textContent='Thanks for your feedback. Online message delivery is not connected yet.';
   });
+}
+const revealTargets=document.querySelectorAll('.section-kicker,.section-heading,.feature-card,.update-row,.garage-copy,.garage-stage,.faq-list details,.contact-form');
+if('IntersectionObserver' in window){
+  const revealObserver=new IntersectionObserver(entries=>{
+    entries.forEach(entry=>{
+      if(entry.isIntersecting){
+        entry.target.classList.add('is-visible');
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  },{threshold:0.12});
+  revealTargets.forEach(target=>{
+    target.classList.add('reveal-on-scroll');
+    revealObserver.observe(target);
+  });
+}else{
+  revealTargets.forEach(target=>target.classList.add('is-visible'));
 }
